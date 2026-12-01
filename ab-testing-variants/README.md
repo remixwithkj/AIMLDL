@@ -2,7 +2,7 @@
 
 **The many colours of A/B: go/no-go decisions with A/B, A/B/n and multivariate tests.** Companion spreadsheet for the aimldl.io post.
 
-**Blog:** [A/B testing: the most used, partly understood, often misused tool](https://aimldl.io) (direct link added after publishing)  
+**Blog:** [A/B testing: the most used, partly understood, often misused tool](https://aimldl.io/2026/12/01/ab-testing-ab-abn-multivariate/)  
 **Previous post:** [Customer segments are not isolated islands; they are a continuum of probabilities](https://aimldl.io/2026/11/22/customer-segments-are-a-continuum-of-probabilities/) · [code](https://github.com/remixwithkj/AIMLDL/tree/main/github_upload/customer-affinity-segmentation)
 
 ---
