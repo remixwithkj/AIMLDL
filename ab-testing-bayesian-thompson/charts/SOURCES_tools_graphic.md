@@ -1,0 +1,13 @@
+# Sources — "Who offers what" tools graphic (checked 6 Dec 2026)
+- Google Optimize sunset 30 Sept 2023: support.google.com/optimize/answer/11417589
+- Google Ads custom experiments (fixed split; split can't change mid-experiment): support.google.com/google-ads/answer/10683687, /13826584
+- Google Ads ad rotation "Optimize" (prioritises ads expected to perform better; automatic with Smart Bidding): support.google.com/google-ads/answer/112876
+- Google responsive search ads (AI finds best combination): support.google.com/google-ads/answer/6167122
+- Meta Advantage+ creative / Dynamic Creative: developers.facebook.com/docs/marketing-api/creative/advantage-creative ; .../asset-feed-spec/dynamic-creative
+- Meta A/B test (Experiments) and Creative Testing: jonloomer.com/meta-creative-testing ; convert.com Meta ads A/B guide
+- Amazon Manage Your Experiments (A/B, multi-attribute): sell.amazon.com/tools/manage-your-experiments ; Seller Central help
+- Optimizely MAB uses Thompson Sampling for binary metrics: support.optimizely.com/hc/en-us/articles/4410289035405 ; Stats Engine sequential (frequentist): certification.optimizely.com stats-engine deep dive
+- VWO: Thompson sampling + epsilon-greedy in bandit mode, SmartStats Bayesian: vwo.com/glossary/multi-armed-bandit-testing ; Shopify app: apps.shopify.com/vwo
+- Statsig Autotune (Thompson sampling, traffic = P(best)); Bayesian mode (chance to beat, expected loss): docs.statsig.com/autotune/multi-armed-bandit ; docs.statsig.com/experiments-plus/bayesian
+- Adobe Target Auto-Allocate (multi-armed bandit, Bernstein bounds); Thompson sampling inside Auto-Target (Premium); full-factorial MVT: experienceleague.adobe.com auto-allocate and auto-target pages
+- Unbounce Smart Traffic (AI routes each visitor to the variant most likely to convert): documentation.unbounce.com/hc/en-us/articles/360036411591

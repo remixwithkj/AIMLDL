@@ -3,6 +3,7 @@
 **The many colours of A/B: go/no-go decisions with A/B, A/B/n and multivariate tests.** Companion spreadsheet for the aimldl.io post.
 
 **Blog:** [A/B testing: the most used, partly understood, often misused tool](https://aimldl.io/2026/12/01/ab-testing-ab-abn-multivariate/)  
+**Part 2 (Bayesian A/B and Thompson sampling):** [code](https://github.com/remixwithkj/AIMLDL/tree/main/ab-testing-bayesian-thompson)  
 **Previous post:** [Customer segments are not isolated islands; they are a continuum of probabilities](https://aimldl.io/2026/11/22/customer-segments-are-a-continuum-of-probabilities/) · [code](https://github.com/remixwithkj/AIMLDL/tree/main/github_upload/customer-affinity-segmentation)
 
 ---
@@ -17,13 +18,14 @@ The spreadsheet works through each test step by step, with live formulas. Change
 
 ![The A/B testing continuum](charts/ab_continuum.png)
 
-## The three tabs
+## The four tabs
 
 | Tab | Test | Steps in the sheet |
 |---|---|---|
 | `A-B test` | Two leaflets with coded coupons, 20 stores (manual A/B) | Hypotheses (two-sided and right-tail) → 95% confidence interval → pooled z-test → final conclusion |
 | `A-B-n test` | Four headlines on the pre-order page | Chi-square gate → raised bar (Bonferroni) → each headline vs the control → right-tail check for the winner → final conclusion |
 | `Multivariate test` | 4 headlines × 6 hero images = 24 versions | Chi-square gate → main effects (headline, image) → interaction check → winners vs the control at a raised bar → final conclusion |
+| `Bayesian A-B test` | Camera vs Battery headline, checked weekly (Part 2) | Prior → updated beliefs and 95% ranges → 10,000 draws: chance Battery is better → expected loss → stop rule → final conclusion |
 
 ## What it finds (illustrative data)
 
@@ -39,7 +41,7 @@ The spreadsheet works through each test step by step, with live formulas. Change
 
 | File | What it is |
 |---|---|
-| `Variants of AB testing.xlsx` | The workbook: A-B test, A-B-n test and Multivariate test tabs |
+| `Variants of AB testing.xlsx` | The workbook: A-B test, A-B-n test, Multivariate test and Bayesian A-B test tabs |
 | `charts/` | Graphics used in the blog (wide versions; `_mobile` versions for small screens) |
 
 ## Use it on your own test
