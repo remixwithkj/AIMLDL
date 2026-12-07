@@ -2,7 +2,7 @@
 
 **Which ad wins, what's the cost of a wrong call – let your visitors decide the odds.** Companion notebook for the aimldl.io post (A/B testing, Part 2).
 
-**Blog:** BLOG_LINK_AFTER_PUBLISHING  
+**Blog:** [A step change upgrade from A/B: test smarter, stop sooner, stay assured](https://aimldl.io/2026/12/07/bayesian-ab-testing-thompson-sampling/)  
 **Kaggle notebook:** [A step change upgrade to A/B testing](https://www.kaggle.com/code/krjynt/a-step-change-upgrade-to-a-b-testing)  
 **Dataset:** [jPhone P4 pre-orders: Camera vs Battery A/B test](https://www.kaggle.com/datasets/krjynt/jphone-p4-pre-orders-camera-vs-battery-ab-test) (CC BY 4.0)  
 **Previous post:** [A/B testing: the most used, partly understood, often misused tool](https://aimldl.io/2026/12/01/ab-testing-ab-abn-multivariate/) · [code](https://github.com/remixwithkj/AIMLDL/tree/main/ab-testing-variants)
