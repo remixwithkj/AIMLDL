@@ -2,7 +2,8 @@
 
 **Bidding and winning for position 1 on SERP might not yield the best ROI. Impressions and clicks look great at the top; however CLV and conversion rate should objectively decide whether the slot is worth it.** Companion notebook for the aimldl.io post.
 
-**Blog:** BLOG_LINK_AFTER_PUBLISHING
+**Blog:** [Pole position in paid search: winning the top slot, losing the profit](https://aimldl.io/2026/12/13/pole-position-paid-search-bidding/)  
+**Kaggle notebook:** [Pole position in paid search: top slot vs profit](https://www.kaggle.com/code/krjynt/pole-position-in-paid-search-top-slot-vs-profit)  
 **Data:** none. Every input is an illustrative estimate set in the notebook's Settings cell; replace them with your own and run all cells again.
 
 ---
