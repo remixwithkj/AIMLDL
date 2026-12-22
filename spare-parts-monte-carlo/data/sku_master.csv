@@ -1,0 +1,31 @@
+sku_id,category,range_name,ufr_12m
+FAU-01,Faucet,Faucet range 01,0.0172
+FAU-02,Faucet,Faucet range 02,0.0356
+FAU-03,Faucet,Faucet range 03,0.0287
+FAU-04,Faucet,Faucet range 04,0.0248
+FAU-05,Faucet,Faucet range 05,0.0242
+FAU-06,Faucet,Faucet range 06,0.0416
+FAU-07,Faucet,Faucet range 07,0.0462
+FAU-08,Faucet,Faucet range 08,0.0171
+FAU-09,Faucet,Faucet range 09,0.0361
+FAU-10,Faucet,Faucet range 10,0.0219
+SHW-01,Showerhead,Showerhead range 01,0.0487
+SHW-02,Showerhead,Showerhead range 02,0.0468
+SHW-03,Showerhead,Showerhead range 03,0.0354
+SHW-04,Showerhead,Showerhead range 04,0.0401
+SHW-05,Showerhead,Showerhead range 05,0.0306
+SHW-06,Showerhead,Showerhead range 06,0.043
+SHW-07,Showerhead,Showerhead range 07,0.0279
+SHW-08,Showerhead,Showerhead range 08,0.0236
+SHW-09,Showerhead,Showerhead range 09,0.0211
+SHW-10,Showerhead,Showerhead range 10,0.0191
+TNK-FRM-MEC,In-wall tank,"In-wall tank, frameless, mechanical",0.031
+TNK-FRM-PNE,In-wall tank,"In-wall tank, frameless, pneumatic",0.0272
+TNK-HLF-MEC,In-wall tank,"In-wall tank, half frame, mechanical",0.0365
+TNK-HLF-PNE,In-wall tank,"In-wall tank, half frame, pneumatic",0.0105
+TNK-FUL-MEC,In-wall tank,"In-wall tank, full frame, mechanical",0.0279
+TNK-FUL-PNE,In-wall tank,"In-wall tank, full frame, pneumatic",0.0246
+MIR-01,Electronic mirror,Electronic mirror range 01,0.0178
+MIR-02,Electronic mirror,Electronic mirror range 02,0.0338
+MIR-03,Electronic mirror,Electronic mirror range 03,0.0274
+MIR-04,Electronic mirror,Electronic mirror range 04,0.022

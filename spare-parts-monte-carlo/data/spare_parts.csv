@@ -1,0 +1,21 @@
+spare_id,spare_name,category,part_type
+SP-HDL-01,"Faucet handle, range 01",Faucet,unique
+SP-HDL-02,"Faucet handle, range 02",Faucet,unique
+SP-HDL-03,"Faucet handle, range 03",Faucet,unique
+SP-HDL-04,"Faucet handle, range 04",Faucet,unique
+SP-HDL-05,"Faucet handle, range 05",Faucet,unique
+SP-HDL-06,"Faucet handle, range 06",Faucet,unique
+SP-HDL-07,"Faucet handle, range 07",Faucet,unique
+SP-HDL-08,"Faucet handle, range 08",Faucet,unique
+SP-HDL-09,"Faucet handle, range 09",Faucet,unique
+SP-HDL-10,"Faucet handle, range 10",Faucet,unique
+SP-AER,Aerator,Faucet,common
+SP-FLR,Flow regulator,Showerhead,common
+SP-TNK-FRM-MEC,"In-wall tank body, frameless, mechanical",In-wall tank,unique
+SP-TNK-FRM-PNE,"In-wall tank body, frameless, pneumatic",In-wall tank,unique
+SP-TNK-HLF-MEC,"In-wall tank body, half frame, mechanical",In-wall tank,unique
+SP-TNK-HLF-PNE,"In-wall tank body, half frame, pneumatic",In-wall tank,unique
+SP-TNK-FUL-MEC,"In-wall tank body, full frame, mechanical",In-wall tank,unique
+SP-TNK-FUL-PNE,"In-wall tank body, full frame, pneumatic",In-wall tank,unique
+SP-SIP,Siphonic control,In-wall tank,common
+SP-DRV,Mirror driver,Electronic mirror,common
