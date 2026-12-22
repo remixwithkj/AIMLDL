@@ -2,6 +2,7 @@
 
 **Stock spare parts with Monte Carlo simulation for a service level, not for unreliable monthly averages.** Companion notebook for the aimldl.io post.
 
+**Kaggle notebook:** [For want of a washer, the trust was lost](https://www.kaggle.com/code/krjynt/for-want-of-a-washer-the-trust-was-lost)  
 **Kaggle dataset:** [For want of a washer, the trust was lost](https://www.kaggle.com/datasets/krjynt/spare-parts-demand-monte-carlo)  
 **Data:** synthetic, in [`data/`](data/) (same files as the Kaggle dataset). All figures are made up and only illustrate the method.
 
