@@ -3,6 +3,8 @@
 **Which segments to go after, and how much to spend on each.** Companion notebook and spreadsheet for the aimldl.io post.
 
 **Blog:** [What is a customer really worth? From RFM segments to CLV](https://aimldl.io/2026/12/28/customer-lifetime-value-rfm-segments/)  
+**Kaggle notebook:** [What is a customer really worth? RFM to CLV](https://www.kaggle.com/code/krjynt/what-is-a-customer-really-worth-rfm-to-clv)  
+**Also on:** [Kaggle writeup](https://www.kaggle.com/writeups/krjynt/what-is-a-customer-really-worth-from-rfm-segments) · [Medium](https://medium.com/@kumarjay3647/what-is-a-customer-really-worth-from-rfm-segments-to-clv-cb7bc3cec08f)  
 **Data:** [Online Retail II, merged 2009–2011](https://www.kaggle.com/datasets/krjynt/online-retail-ii-2009-2011-merged) (public; the notebook downloads it from Kaggle)  
 **Builds on:** [All Customers Are Equal, But Some Are More Equal Than Others: RFM, Step by Step](https://aimldl.io/2026/10/24/all-customers-are-equal-but-some-are-more-equal-than-others-rfm-step-by-step/) ([code](../rfm-analysis))
 
